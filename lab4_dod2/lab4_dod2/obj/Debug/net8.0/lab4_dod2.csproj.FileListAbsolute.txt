@@ -1,0 +1,14 @@
+D:\kpp\lab4_dod2\lab4_dod2\bin\Debug\net8.0\lab4_dod2.exe
+D:\kpp\lab4_dod2\lab4_dod2\bin\Debug\net8.0\lab4_dod2.deps.json
+D:\kpp\lab4_dod2\lab4_dod2\bin\Debug\net8.0\lab4_dod2.runtimeconfig.json
+D:\kpp\lab4_dod2\lab4_dod2\bin\Debug\net8.0\lab4_dod2.dll
+D:\kpp\lab4_dod2\lab4_dod2\bin\Debug\net8.0\lab4_dod2.pdb
+D:\kpp\lab4_dod2\lab4_dod2\obj\Debug\net8.0\lab4_dod2.GeneratedMSBuildEditorConfig.editorconfig
+D:\kpp\lab4_dod2\lab4_dod2\obj\Debug\net8.0\lab4_dod2.AssemblyInfoInputs.cache
+D:\kpp\lab4_dod2\lab4_dod2\obj\Debug\net8.0\lab4_dod2.AssemblyInfo.cs
+D:\kpp\lab4_dod2\lab4_dod2\obj\Debug\net8.0\lab4_dod2.csproj.CoreCompileInputs.cache
+D:\kpp\lab4_dod2\lab4_dod2\obj\Debug\net8.0\lab4_dod2.dll
+D:\kpp\lab4_dod2\lab4_dod2\obj\Debug\net8.0\refint\lab4_dod2.dll
+D:\kpp\lab4_dod2\lab4_dod2\obj\Debug\net8.0\lab4_dod2.pdb
+D:\kpp\lab4_dod2\lab4_dod2\obj\Debug\net8.0\lab4_dod2.genruntimeconfig.cache
+D:\kpp\lab4_dod2\lab4_dod2\obj\Debug\net8.0\ref\lab4_dod2.dll
